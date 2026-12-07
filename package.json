@@ -1,0 +1,28 @@
+{
+  "name": "ci-flake-triage",
+  "version": "1.0.0",
+  "description": "Clean-room Node.js + TypeScript CI test report parser, flakiness scorer, latency percentile analyzer, and regression diff CLI.",
+  "type": "module",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "bin": {
+    "ci-flake-triage": "./src/cli.ts"
+  },
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.ts",
+    "cli": "node src/cli.ts"
+  },
+  "keywords": [
+    "ci",
+    "flaky-tests",
+    "junit",
+    "tap",
+    "test-triage",
+    "typescript"
+  ],
+  "license": "MIT"
+}
